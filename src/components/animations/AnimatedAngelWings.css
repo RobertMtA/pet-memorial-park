@@ -1,0 +1,240 @@
+/* Animated Angel Wings Styles */
+.animated-angel-wings {
+  display: inline-block;
+  position: relative;
+  filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.3));
+}
+
+.wings-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Tamaños */
+.wings-small {
+  width: 60px;
+  height: 36px;
+}
+
+.wings-medium {
+  width: 100px;
+  height: 60px;
+}
+
+.wings-large {
+  width: 150px;
+  height: 90px;
+}
+
+.wings-xlarge {
+  width: 200px;
+  height: 120px;
+}
+
+/* Animaciones de las alas */
+.wing-left {
+  transform-origin: 90px 60px;
+  animation: wingFlutterLeft var(--wing-duration, 3s) ease-in-out infinite;
+}
+
+.wing-right {
+  transform-origin: 110px 60px;
+  animation: wingFlutterRight var(--wing-duration, 3s) ease-in-out infinite;
+}
+
+/* Velocidades de animación */
+.wings-slow {
+  --wing-duration: 4s;
+}
+
+.wings-medium-speed {
+  --wing-duration: 3s;
+}
+
+.wings-fast {
+  --wing-duration: 2s;
+}
+
+/* Keyframes para el aleteo de las alas */
+@keyframes wingFlutterLeft {
+  0%, 100% {
+    transform: rotateY(0deg) rotateZ(0deg);
+  }
+  25% {
+    transform: rotateY(-15deg) rotateZ(-5deg);
+  }
+  50% {
+    transform: rotateY(-25deg) rotateZ(-8deg);
+  }
+  75% {
+    transform: rotateY(-15deg) rotateZ(-5deg);
+  }
+}
+
+@keyframes wingFlutterRight {
+  0%, 100% {
+    transform: rotateY(0deg) rotateZ(0deg);
+  }
+  25% {
+    transform: rotateY(15deg) rotateZ(5deg);
+  }
+  50% {
+    transform: rotateY(25deg) rotateZ(8deg);
+  }
+  75% {
+    transform: rotateY(15deg) rotateZ(5deg);
+  }
+}
+
+/* Animaciones de las plumas individuales */
+.feather {
+  animation: featherShimmer 4s ease-in-out infinite;
+}
+
+.feather-1 {
+  animation-delay: 0s;
+}
+
+.feather-2 {
+  animation-delay: 0.5s;
+}
+
+.feather-3 {
+  animation-delay: 1s;
+}
+
+.feather-4 {
+  animation-delay: 1.5s;
+}
+
+@keyframes featherShimmer {
+  0%, 100% {
+    opacity: 0.8;
+    filter: brightness(1);
+  }
+  50% {
+    opacity: 1;
+    filter: brightness(1.2);
+  }
+}
+
+/* Animaciones de partículas de luz */
+.light-particles {
+  animation: particleFloat 6s ease-in-out infinite;
+}
+
+.particle {
+  animation: particleTwinkle 2s ease-in-out infinite;
+}
+
+.particle-1 {
+  animation-delay: 0s;
+}
+
+.particle-2 {
+  animation-delay: 0.4s;
+}
+
+.particle-3 {
+  animation-delay: 0.8s;
+}
+
+.particle-4 {
+  animation-delay: 1.2s;
+}
+
+.particle-5 {
+  animation-delay: 1.6s;
+}
+
+@keyframes particleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes particleTwinkle {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.5);
+  }
+}
+
+/* Efectos hover */
+.animated-angel-wings:hover .wing-left {
+  animation-duration: 1.5s;
+}
+
+.animated-angel-wings:hover .wing-right {
+  animation-duration: 1.5s;
+}
+
+.animated-angel-wings:hover {
+  filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.6));
+}
+
+/* Animación de entrada */
+.animated-angel-wings {
+  animation: angelAppear 2s ease-out;
+}
+
+@keyframes angelAppear {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.8);
+  }
+  50% {
+    opacity: 0.7;
+    transform: translateY(-5px) scale(1.05);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0px) scale(1);
+  }
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .wings-xlarge {
+    width: 120px;
+    height: 72px;
+  }
+  
+  .wings-large {
+    width: 100px;
+    height: 60px;
+  }
+  
+  .wings-medium {
+    width: 80px;
+    height: 48px;
+  }
+  
+  .wings-small {
+    width: 50px;
+    height: 30px;
+  }
+}
+
+/* Accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+  .wing-left,
+  .wing-right,
+  .feather,
+  .light-particles,
+  .particle {
+    animation: none;
+  }
+  
+  .animated-angel-wings {
+    animation: none;
+  }
+}

@@ -1,0 +1,88 @@
+/* Fade In Up Animation Styles */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(var(--distance, 30px));
+  transition: 
+    opacity var(--duration, 0.6s) ease-out var(--delay, 0s),
+    transform var(--duration, 0.6s) ease-out var(--delay, 0s);
+}
+
+.fade-in-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Variaciones de la animación */
+.fade-in-up.fast {
+  --duration: 0.3s;
+}
+
+.fade-in-up.slow {
+  --duration: 1s;
+}
+
+.fade-in-up.far {
+  --distance: 60px;
+}
+
+.fade-in-up.near {
+  --distance: 15px;
+}
+
+/* Efectos adicionales */
+.fade-in-up.scale {
+  transform: translateY(var(--distance, 30px)) scale(0.9);
+}
+
+.fade-in-up.scale.visible {
+  transform: translateY(0) scale(1);
+}
+
+.fade-in-up.blur {
+  filter: blur(5px);
+  transform: translateY(var(--distance, 30px));
+}
+
+.fade-in-up.blur.visible {
+  filter: blur(0);
+  transform: translateY(0);
+}
+
+/* Animación de rebote suave */
+.fade-in-up.bounce.visible {
+  animation: bounceIn var(--duration, 0.6s) ease-out var(--delay, 0s) forwards;
+}
+
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: translateY(var(--distance, 30px)) scale(0.9);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(-5px) scale(1.02);
+  }
+  80% {
+    transform: translateY(2px) scale(0.99);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Prefers reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .fade-in-up {
+    transition: opacity var(--duration, 0.6s) ease-out var(--delay, 0s);
+    transform: none;
+  }
+  
+  .fade-in-up.visible {
+    transform: none;
+  }
+  
+  .fade-in-up.bounce.visible {
+    animation: none;
+  }
+}

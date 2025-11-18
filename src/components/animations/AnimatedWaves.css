@@ -1,0 +1,188 @@
+.animated-waves {
+  position: absolute;
+  width: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.animated-waves--top {
+  top: 0;
+  transform: rotate(180deg);
+}
+
+.animated-waves--bottom {
+  bottom: 0;
+}
+
+.animated-waves__svg {
+  position: relative;
+  display: block;
+  width: calc(100% + 1.3px);
+  height: 100%;
+}
+
+.animated-waves__path {
+  animation-fill-mode: forwards;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+}
+
+/* Speed Variants */
+.animated-waves--slow .animated-waves__path--1 {
+  animation: waveMove1 20s infinite;
+}
+
+.animated-waves--slow .animated-waves__path--2 {
+  animation: waveMove2 18s infinite reverse;
+}
+
+.animated-waves--slow .animated-waves__path--3 {
+  animation: waveMove3 22s infinite;
+}
+
+.animated-waves--medium .animated-waves__path--1 {
+  animation: waveMove1 15s infinite;
+}
+
+.animated-waves--medium .animated-waves__path--2 {
+  animation: waveMove2 13s infinite reverse;
+}
+
+.animated-waves--medium .animated-waves__path--3 {
+  animation: waveMove3 17s infinite;
+}
+
+.animated-waves--fast .animated-waves__path--1 {
+  animation: waveMove1 10s infinite;
+}
+
+.animated-waves--fast .animated-waves__path--2 {
+  animation: waveMove2 8s infinite reverse;
+}
+
+.animated-waves--fast .animated-waves__path--3 {
+  animation: waveMove3 12s infinite;
+}
+
+/* Wave Animations */
+@keyframes waveMove1 {
+  0% {
+    d: path("M0,60 C300,120 600,0 900,60 C1050,90 1150,30 1200,60 L1200,120 L0,120 Z");
+  }
+  25% {
+    d: path("M0,80 C300,40 600,120 900,80 C1050,50 1150,110 1200,80 L1200,120 L0,120 Z");
+  }
+  50% {
+    d: path("M0,40 C300,100 600,20 900,40 C1050,70 1150,10 1200,40 L1200,120 L0,120 Z");
+  }
+  75% {
+    d: path("M0,100 C300,20 600,140 900,100 C1050,130 1150,70 1200,100 L1200,120 L0,120 Z");
+  }
+  100% {
+    d: path("M0,60 C300,120 600,0 900,60 C1050,90 1150,30 1200,60 L1200,120 L0,120 Z");
+  }
+}
+
+@keyframes waveMove2 {
+  0% {
+    d: path("M0,80 C300,20 600,100 900,40 C1050,10 1150,70 1200,40 L1200,120 L0,120 Z");
+  }
+  33% {
+    d: path("M0,60 C300,80 600,40 900,100 C1050,70 1150,30 1200,100 L1200,120 L0,120 Z");
+  }
+  66% {
+    d: path("M0,100 C300,60 600,120 900,20 C1050,50 1150,90 1200,20 L1200,120 L0,120 Z");
+  }
+  100% {
+    d: path("M0,80 C300,20 600,100 900,40 C1050,10 1150,70 1200,40 L1200,120 L0,120 Z");
+  }
+}
+
+@keyframes waveMove3 {
+  0% {
+    d: path("M0,100 C300,140 600,60 900,100 C1050,130 1150,90 1200,100 L1200,120 L0,120 Z");
+  }
+  20% {
+    d: path("M0,80 C300,120 600,80 900,80 C1050,110 1150,70 1200,80 L1200,120 L0,120 Z");
+  }
+  40% {
+    d: path("M0,120 C300,80 600,120 900,120 C1050,90 1150,110 1200,120 L1200,120 L0,120 Z");
+  }
+  60% {
+    d: path("M0,90 C300,130 600,50 900,90 C1050,120 1150,80 1200,90 L1200,120 L0,120 Z");
+  }
+  80% {
+    d: path("M0,110 C300,70 600,110 900,110 C1050,80 1150,100 1200,110 L1200,120 L0,120 Z");
+  }
+  100% {
+    d: path("M0,100 C300,140 600,60 900,100 C1050,130 1150,90 1200,100 L1200,120 L0,120 Z");
+  }
+}
+
+/* Alternative animation using transform for better browser support */
+.animated-waves--transform .animated-waves__path--1 {
+  animation: waveTransform1 15s infinite ease-in-out;
+}
+
+.animated-waves--transform .animated-waves__path--2 {
+  animation: waveTransform2 13s infinite ease-in-out reverse;
+}
+
+.animated-waves--transform .animated-waves__path--3 {
+  animation: waveTransform3 17s infinite ease-in-out;
+}
+
+@keyframes waveTransform1 {
+  0%, 100% {
+    transform: translateX(0px) translateY(0px);
+  }
+  25% {
+    transform: translateX(-25px) translateY(5px);
+  }
+  50% {
+    transform: translateX(25px) translateY(-5px);
+  }
+  75% {
+    transform: translateX(-15px) translateY(3px);
+  }
+}
+
+@keyframes waveTransform2 {
+  0%, 100% {
+    transform: translateX(0px) translateY(0px) scaleY(1);
+  }
+  33% {
+    transform: translateX(30px) translateY(-3px) scaleY(1.1);
+  }
+  66% {
+    transform: translateX(-20px) translateY(4px) scaleY(0.9);
+  }
+}
+
+@keyframes waveTransform3 {
+  0%, 100% {
+    transform: translateX(0px) translateY(0px) scaleX(1);
+  }
+  50% {
+    transform: translateX(15px) translateY(-2px) scaleX(1.05);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .animated-waves {
+    height: 100px !important;
+  }
+  
+  .animated-waves__svg {
+    height: 100px;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .animated-waves__path {
+    animation: none;
+  }
+}

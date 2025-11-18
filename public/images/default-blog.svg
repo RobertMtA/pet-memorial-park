@@ -1,0 +1,32 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="defaultBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E3F2FD;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#BBDEFB;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#defaultBg)"/>
+  
+  <!-- Central paw print -->
+  <g transform="translate(200, 150)">
+    <ellipse cx="0" cy="0" rx="25" ry="18" fill="#2196F3" opacity="0.7"/>
+    <circle cx="-15" cy="-20" r="8" fill="#2196F3" opacity="0.7"/>
+    <circle cx="15" cy="-20" r="8" fill="#2196F3" opacity="0.7"/>
+    <circle cx="-8" cy="-30" r="6" fill="#2196F3" opacity="0.7"/>
+    <circle cx="8" cy="-30" r="6" fill="#2196F3" opacity="0.7"/>
+  </g>
+  
+  <!-- Heart -->
+  <path d="M200 200 C195 195, 185 195, 185 205 C185 210, 200 225, 200 225 C200 225, 215 210, 215 205 C215 195, 205 195, 200 200 Z" fill="#FF6B6B" opacity="0.6"/>
+  
+  <!-- Decorative elements -->
+  <circle cx="100" cy="80" r="4" fill="#2196F3" opacity="0.4"/>
+  <circle cx="300" cy="90" r="3" fill="#FF6B6B" opacity="0.4"/>
+  <circle cx="80" cy="220" r="5" fill="#4CAF50" opacity="0.4"/>
+  <circle cx="320" cy="210" r="4" fill="#FF9800" opacity="0.4"/>
+  
+  <!-- Text -->
+  <text x="200" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1976D2" opacity="0.8">Pet Memorial Park</text>
+</svg>

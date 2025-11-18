@@ -1,0 +1,561 @@
+/* Angel Pet Memorial Styles */
+.angel-pet-memorial {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: radial-gradient(circle at center, rgba(255, 215, 0, 0.1) 0%, rgba(135, 206, 235, 0.05) 50%, transparent 100%);
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  overflow: visible;
+  min-height: fit-content;
+}
+
+.memorial-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+/* Tamaños del memorial */
+.memorial-small {
+  width: 200px;
+  height: auto;
+  min-height: 180px;
+  padding: 1rem;
+}
+
+.memorial-medium {
+  width: 300px;
+  height: auto;
+  min-height: 250px;
+  padding: 1.5rem;
+}
+
+.memorial-large {
+  width: 400px;
+  height: auto;
+  min-height: 320px;
+  padding: 2rem;
+}
+
+.memorial-xlarge {
+  width: 500px;
+  height: auto;
+  min-height: 400px;
+  padding: 2.5rem;
+}
+
+/* Layouts */
+.layout-centered .pet-container {
+  position: relative;
+  z-index: 10;
+}
+
+.layout-wings-behind .pet-container {
+  position: relative;
+  z-index: 10;
+}
+
+.layout-wings-above .pet-container {
+  position: relative;
+  z-index: 10;
+  margin-top: 2rem;
+}
+
+/* Posicionamiento de alas */
+.wings-background {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+  opacity: 0.7;
+}
+
+.wings-above {
+  position: absolute;
+  top: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 8;
+}
+
+.wings-lateral {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 8;
+}
+
+.wing-left-side {
+  position: absolute;
+  left: -20px;
+  top: 50%;
+  transform: translateY(-50%) rotate(-15deg);
+  opacity: 0.8;
+}
+
+.wing-right-side {
+  position: absolute;
+  right: -20px;
+  top: 50%;
+  transform: translateY(-50%) rotate(15deg) scaleX(-1);
+  opacity: 0.8;
+}
+
+/* Información del memorial */
+.memorial-info {
+  text-align: center;
+  margin-top: 1rem;
+  z-index: 15;
+  position: relative;
+}
+
+.pet-name {
+  font-family: 'Georgia', serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #4a4a4a;
+  margin: 0.5rem 0;
+  text-shadow: 0 2px 4px rgba(255, 215, 0, 0.3);
+  animation: nameGlow 3s ease-in-out infinite;
+}
+
+.memorial-message {
+  font-family: 'Arial', sans-serif;
+  font-size: 0.9rem;
+  color: #666;
+  margin: 0.5rem 0;
+  line-height: 1.4;
+  font-style: italic;
+  animation: messageFloat 4s ease-in-out infinite;
+}
+
+@keyframes nameGlow {
+  0%, 100% {
+    text-shadow: 0 2px 4px rgba(255, 215, 0, 0.3);
+  }
+  50% {
+    text-shadow: 0 2px 8px rgba(255, 215, 0, 0.6);
+  }
+}
+
+@keyframes messageFloat {
+  0%, 100% {
+    transform: translateY(0px);
+    opacity: 0.8;
+  }
+  50% {
+    transform: translateY(-2px);
+    opacity: 1;
+  }
+}
+
+/* Efectos especiales */
+.memorial-effects {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Partículas de luz */
+.light-particles {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.light-particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: var(--color, #ffd700);
+  border-radius: 50%;
+  animation: particleFloat 6s ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+.particle-1 { top: 20%; left: 15%; }
+.particle-2 { top: 30%; right: 20%; }
+.particle-3 { top: 60%; left: 10%; }
+.particle-4 { top: 70%; right: 15%; }
+.particle-5 { top: 40%; left: 80%; }
+.particle-6 { top: 80%; left: 70%; }
+.particle-7 { top: 15%; left: 60%; }
+.particle-8 { top: 85%; right: 60%; }
+
+@keyframes particleFloat {
+  0%, 100% {
+    opacity: 0.3;
+    transform: translateY(0px) scale(1);
+  }
+  25% {
+    opacity: 0.8;
+    transform: translateY(-10px) scale(1.2);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-20px) scale(1.5);
+  }
+  75% {
+    opacity: 0.8;
+    transform: translateY(-10px) scale(1.2);
+  }
+}
+
+/* Rayos de luz */
+.light-rays {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.light-ray {
+  position: absolute;
+  width: 2px;
+  height: 40px;
+  background: linear-gradient(to bottom, var(--color, #ffd700), transparent);
+  animation: rayShine 4s ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+  transform-origin: bottom center;
+}
+
+.ray-1 { top: 10%; left: 25%; transform: rotate(15deg); }
+.ray-2 { top: 20%; right: 30%; transform: rotate(-20deg); }
+.ray-3 { top: 15%; left: 60%; transform: rotate(10deg); }
+.ray-4 { top: 25%; right: 50%; transform: rotate(-15deg); }
+.ray-5 { top: 30%; left: 40%; transform: rotate(25deg); }
+.ray-6 { top: 35%; right: 40%; transform: rotate(-10deg); }
+
+@keyframes rayShine {
+  0%, 100% {
+    opacity: 0;
+    transform: scaleY(0) rotate(var(--rotation, 0deg));
+  }
+  50% {
+    opacity: 0.8;
+    transform: scaleY(1) rotate(var(--rotation, 0deg));
+  }
+}
+
+/* Corazones flotantes */
+.floating-hearts {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.floating-heart {
+  position: absolute;
+  font-size: 1.2rem;
+  animation: heartFloat 8s ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+.heart-1 { top: 25%; left: 20%; }
+.heart-2 { top: 35%; right: 25%; }
+.heart-3 { top: 65%; left: 25%; }
+.heart-4 { top: 75%; right: 30%; }
+
+@keyframes heartFloat {
+  0%, 100% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.8) rotate(0deg);
+  }
+  25% {
+    opacity: 0.6;
+    transform: translateY(0px) scale(1) rotate(5deg);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-15px) scale(1.2) rotate(-5deg);
+  }
+  75% {
+    opacity: 0.6;
+    transform: translateY(-5px) scale(1) rotate(3deg);
+  }
+}
+
+/* Estados hover */
+.angel-pet-memorial.hovered {
+  background: radial-gradient(circle at center, rgba(255, 215, 0, 0.2) 0%, rgba(135, 206, 235, 0.1) 50%, transparent 100%);
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(255, 215, 0, 0.3);
+}
+
+.angel-pet-memorial.hovered .pet-name {
+  animation-duration: 1.5s;
+}
+
+.angel-pet-memorial.hovered .memorial-message {
+  animation-duration: 2s;
+}
+
+.angel-pet-memorial.hovered .light-particle {
+  animation-duration: 3s;
+}
+
+.angel-pet-memorial.hovered .light-ray {
+  animation-duration: 2s;
+}
+
+/* Estado sparkling */
+.angel-pet-memorial.sparkling .light-particle {
+  animation-duration: 1s;
+}
+
+.angel-pet-memorial.sparkling .light-ray {
+  animation-duration: 1.5s;
+}
+
+.angel-pet-memorial.sparkling .floating-heart {
+  animation-duration: 4s;
+}
+
+/* Animación de entrada */
+.angel-pet-memorial {
+  animation: memorialAppear 4s ease-out;
+}
+
+@keyframes memorialAppear {
+  0% {
+    opacity: 0;
+    transform: scale(0.3) translateY(50px);
+    filter: blur(10px);
+  }
+  30% {
+    opacity: 0.3;
+    transform: scale(0.7) translateY(20px);
+    filter: blur(5px);
+  }
+  60% {
+    opacity: 0.7;
+    transform: scale(1.1) translateY(-10px);
+    filter: blur(2px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0px);
+    filter: blur(0px);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .angel-pet-memorial {
+    padding: 1.2rem;
+    margin: 0.5rem;
+  }
+  
+  .memorial-medium {
+    width: 240px;
+    height: 190px;
+    padding: 1rem;
+  }
+  
+  .memorial-large {
+    width: 280px;
+    height: 220px;
+    padding: 1.2rem;
+  }
+  
+  .memorial-xlarge {
+    width: 320px;
+    height: 260px;
+    padding: 1.5rem;
+  }
+  
+  .memorial-small {
+    width: 180px;
+    height: 150px;
+    padding: 0.8rem;
+  }
+  
+  .pet-name {
+    font-size: 1.2rem;
+    line-height: 1.3;
+  }
+  
+  .memorial-message {
+    font-size: 0.8rem;
+    line-height: 1.4;
+  }
+  
+  .wing-left-side,
+  .wing-right-side {
+    display: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .angel-pet-memorial {
+    padding: 1rem;
+    margin: 0.3rem;
+    overflow: visible;
+  }
+  
+  .memorial-medium {
+    width: 220px;
+    height: auto;
+    min-height: 180px;
+    padding: 0.8rem;
+  }
+  
+  .memorial-large {
+    width: 260px;
+    height: auto;
+    min-height: 210px;
+    padding: 1rem;
+  }
+  
+  .memorial-xlarge {
+    width: 300px;
+    height: auto;
+    min-height: 240px;
+    padding: 1.2rem;
+  }
+  
+  .memorial-small {
+    width: 180px;
+    height: auto;
+    min-height: 150px;
+    padding: 0.7rem;
+  }
+  
+  .pet-name {
+    font-size: 1.1rem;
+    line-height: 1.2;
+  }
+  
+  .memorial-message {
+    font-size: 0.75rem;
+    line-height: 1.3;
+  }
+}
+
+@media (max-width: 480px) {
+  .angel-pet-memorial {
+    padding: 0.8rem;
+    margin: 0.2rem;
+    overflow: visible;
+  }
+  
+  .memorial-medium {
+    width: 200px;
+    height: auto;
+    min-height: 160px;
+    padding: 0.7rem;
+  }
+  
+  .memorial-large {
+    width: 220px;
+    height: auto;
+    min-height: 180px;
+    padding: 0.8rem;
+  }
+  
+  .memorial-xlarge {
+    width: 260px;
+    height: auto;
+    min-height: 210px;
+    padding: 1rem;
+  }
+  
+  .memorial-small {
+    width: 160px;
+    height: auto;
+    min-height: 130px;
+    padding: 0.6rem;
+  }
+  
+  .pet-name {
+    font-size: 1rem;
+    line-height: 1.2;
+  }
+  
+  .memorial-message {
+    font-size: 0.7rem;
+    line-height: 1.3;
+  }
+}
+
+@media (max-width: 360px) {
+  .angel-pet-memorial {
+    padding: 0.6rem;
+    margin: 0.1rem;
+    overflow: visible;
+  }
+  
+  .memorial-medium {
+    width: 180px;
+    height: auto;
+    min-height: 140px;
+    padding: 0.6rem;
+  }
+  
+  .memorial-large {
+    width: 200px;
+    height: auto;
+    min-height: 160px;
+    padding: 0.7rem;
+  }
+  
+  .memorial-xlarge {
+    width: 220px;
+    height: auto;
+    min-height: 180px;
+    padding: 0.8rem;
+  }
+  
+  .memorial-small {
+    width: 140px;
+    height: auto;
+    min-height: 110px;
+    padding: 0.5rem;
+  }
+  
+  .pet-name {
+    font-size: 0.9rem;
+    line-height: 1.1;
+  }
+  
+  .memorial-message {
+    font-size: 0.65rem;
+    line-height: 1.2;
+  }
+}
+
+/* Accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+  .angel-pet-memorial,
+  .pet-name,
+  .memorial-message,
+  .light-particle,
+  .light-ray,
+  .floating-heart {
+    animation: none;
+  }
+  
+  .angel-pet-memorial {
+    animation: memorialAppear 1s ease-out;
+  }
+  
+  .angel-pet-memorial.hovered {
+    transform: none;
+  }
+}

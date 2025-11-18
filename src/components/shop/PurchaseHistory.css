@@ -1,0 +1,522 @@
+/* Purchase History Styles */
+.purchase-history {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Header */
+.history-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding: 2rem;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+  border-radius: 20px;
+  border: 1px solid rgba(102, 126, 234, 0.2);
+}
+
+.history-header h2 {
+  font-size: 2.5rem;
+  color: #495057;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.history-header p {
+  font-size: 1.2rem;
+  color: #6c757d;
+  margin: 0;
+}
+
+/* Virtual Cemetery Section */
+.virtual-cemetery-section {
+  margin-bottom: 4rem;
+  padding: 3rem;
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.05) 0%, rgba(135, 206, 235, 0.05) 50%, rgba(255, 182, 193, 0.05) 100%);
+  border-radius: 25px;
+  border: 2px solid rgba(255, 215, 0, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.virtual-cemetery-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 30%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(135, 206, 235, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 50% 50%, rgba(255, 182, 193, 0.1) 0%, transparent 50%);
+  pointer-events: none;
+  animation: celestialGlow 8s ease-in-out infinite;
+}
+
+@keyframes celestialGlow {
+  0%, 100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.cemetery-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  position: relative;
+  z-index: 2;
+}
+
+.cemetery-header h3 {
+  font-size: 2.2rem;
+  color: #495057;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(255, 215, 0, 0.3);
+  animation: titleGlow 3s ease-in-out infinite;
+}
+
+.cemetery-header p {
+  font-size: 1.1rem;
+  color: #6c757d;
+  font-style: italic;
+  margin: 0;
+}
+
+@keyframes titleGlow {
+  0%, 100% {
+    text-shadow: 0 2px 4px rgba(255, 215, 0, 0.3);
+  }
+  50% {
+    text-shadow: 0 4px 8px rgba(255, 215, 0, 0.6);
+  }
+}
+
+.angel-memorials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+  position: relative;
+  z-index: 2;
+}
+
+.cemetery-message {
+  text-align: center;
+  margin-top: 2rem;
+  position: relative;
+  z-index: 2;
+}
+
+.cemetery-message p {
+  font-size: 1.1rem;
+  color: #495057;
+  font-style: italic;
+  font-weight: 500;
+  text-shadow: 0 1px 2px rgba(255, 215, 0, 0.2);
+  animation: messageFloat 4s ease-in-out infinite;
+}
+
+@keyframes messageFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+/* Orders List */
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Order Card */
+.order-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Order Header */
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.order-info h3 {
+  font-size: 1.3rem;
+  color: #495057;
+  margin: 0 0 0.5rem 0;
+  font-weight: 600;
+}
+
+.order-date {
+  color: #6c757d;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+/* Status Badge */
+.status-badge {
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.status-pending {
+  background: rgba(255, 193, 7, 0.2);
+  color: #856404;
+  border: 1px solid rgba(255, 193, 7, 0.3);
+}
+
+.status-processing {
+  background: rgba(0, 123, 255, 0.2);
+  color: #004085;
+  border: 1px solid rgba(0, 123, 255, 0.3);
+}
+
+.status-completed {
+  background: rgba(40, 167, 69, 0.2);
+  color: #155724;
+  border: 1px solid rgba(40, 167, 69, 0.3);
+}
+
+.status-cancelled {
+  background: rgba(220, 53, 69, 0.2);
+  color: #721c24;
+  border: 1px solid rgba(220, 53, 69, 0.3);
+}
+
+.status-refunded {
+  background: rgba(108, 117, 125, 0.2);
+  color: #383d41;
+  border: 1px solid rgba(108, 117, 125, 0.3);
+}
+
+/* Order Items */
+.order-items {
+  padding: 1.5rem 2rem;
+}
+
+.order-item {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.order-item:last-child {
+  border-bottom: none;
+}
+
+/* Item Image */
+.item-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: #f8f9fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.placeholder-image {
+  font-size: 2rem;
+  color: #6c757d;
+}
+
+/* Item Details */
+.item-details {
+  flex: 1;
+}
+
+.item-name {
+  font-size: 1.1rem;
+  color: #495057;
+  margin: 0 0 0.5rem 0;
+  font-weight: 600;
+}
+
+.item-description {
+  color: #6c757d;
+  font-size: 0.9rem;
+  margin: 0 0 0.75rem 0;
+  line-height: 1.4;
+}
+
+.item-meta {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+.item-quantity,
+.item-price {
+  font-weight: 500;
+}
+
+/* Item Total */
+.item-total {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.total-price {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #495057;
+}
+
+/* Order Footer */
+.order-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background: #f8f9fa;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.order-total {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #495057;
+}
+
+.payment-method {
+  color: #6c757d;
+  font-size: 0.9rem;
+  text-transform: capitalize;
+}
+
+/* Empty States */
+.auth-required,
+.loading-state,
+.error-state,
+.empty-history {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: #6c757d;
+}
+
+.auth-icon,
+.error-icon,
+.empty-icon {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  display: block;
+}
+
+.auth-required h3,
+.error-state h3,
+.empty-history h3 {
+  font-size: 1.5rem;
+  color: #495057;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.auth-required p,
+.error-state p,
+.empty-history p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+/* Loading State */
+.loading-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid #e9ecef;
+  border-top: 4px solid #667eea;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .purchase-history {
+    padding: 1rem;
+  }
+
+  .history-header {
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .history-header h2 {
+    font-size: 2rem;
+  }
+
+  .history-header p {
+    font-size: 1rem;
+  }
+
+  /* Virtual Cemetery Responsive */
+  .virtual-cemetery-section {
+    padding: 2rem 1.5rem;
+    margin-bottom: 3rem;
+  }
+
+  .cemetery-header h3 {
+    font-size: 1.8rem;
+  }
+
+  .cemetery-header p {
+    font-size: 1rem;
+  }
+
+  .angel-memorials-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .cemetery-message p {
+    font-size: 1rem;
+  }
+
+  .order-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.5rem;
+  }
+
+  .order-items {
+    padding: 1rem 1.5rem;
+  }
+
+  .order-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    text-align: left;
+  }
+
+  .item-image {
+    width: 60px;
+    height: 60px;
+  }
+
+  .item-total {
+    text-align: left;
+    width: 100%;
+  }
+
+  .order-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .history-header h2 {
+    font-size: 1.8rem;
+  }
+
+  /* Virtual Cemetery Mobile */
+  .virtual-cemetery-section {
+    padding: 1.5rem 1rem;
+  }
+
+  .cemetery-header h3 {
+    font-size: 1.5rem;
+  }
+
+  .cemetery-header p {
+    font-size: 0.9rem;
+  }
+
+  .cemetery-message p {
+    font-size: 0.9rem;
+  }
+
+  .order-header {
+    padding: 1rem;
+  }
+
+  .order-items {
+    padding: 1rem;
+  }
+
+  .order-item {
+    padding: 0.75rem 0;
+  }
+
+  .item-name {
+    font-size: 1rem;
+  }
+
+  .item-meta {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .order-footer {
+    padding: 1rem;
+  }
+
+  .order-total {
+    font-size: 1.2rem;
+  }
+}
+
+/* Accesibilidad para el cementerio virtual */
+@media (prefers-reduced-motion: reduce) {
+  .virtual-cemetery-section::before,
+  .cemetery-header h3,
+  .cemetery-message p {
+    animation: none;
+  }
+}

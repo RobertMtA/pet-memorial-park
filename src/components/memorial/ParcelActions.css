@@ -1,0 +1,267 @@
+/* Parcel Actions Overlay */
+.parcel-actions-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  backdrop-filter: blur(5px);
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Parcel Actions Modal */
+.parcel-actions {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem;
+  max-width: 500px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  animation: slideUp 0.3s ease;
+  position: relative;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Actions Header */
+.actions-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #f8f9fa;
+}
+
+.actions-header h3 {
+  font-size: 1.5rem;
+  color: #495057;
+  margin: 0;
+  font-weight: 600;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #6c757d;
+  cursor: pointer;
+  padding: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.close-btn:hover {
+  background: #f8f9fa;
+  color: #495057;
+  transform: rotate(90deg);
+}
+
+/* Actions Grid */
+.actions-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+/* Action Card */
+.action-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  border: 2px solid #e9ecef;
+  border-radius: 15px;
+  background: #f8f9fa;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: inherit;
+  position: relative;
+  overflow: hidden;
+}
+
+.action-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  transition: left 0.5s ease;
+}
+
+.action-card:hover::before {
+  left: 100%;
+}
+
+.action-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  border-color: #6c757d;
+}
+
+/* Action Icon */
+.action-icon {
+  font-size: 3rem;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  flex-shrink: 0;
+}
+
+/* Action Content */
+.action-content {
+  flex: 1;
+}
+
+.action-content h4 {
+  font-size: 1.3rem;
+  color: #495057;
+  margin: 0 0 0.5rem 0;
+  font-weight: 600;
+}
+
+.action-content p {
+  color: #6c757d;
+  margin: 0;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+/* Specific Action Styles */
+.tombstone-action {
+  background: linear-gradient(135deg, rgba(108, 117, 125, 0.1) 0%, rgba(173, 181, 189, 0.1) 100%);
+  border-color: rgba(108, 117, 125, 0.3);
+}
+
+.tombstone-action:hover {
+  background: linear-gradient(135deg, rgba(108, 117, 125, 0.15) 0%, rgba(173, 181, 189, 0.15) 100%);
+  border-color: #6c757d;
+}
+
+.flowers-action {
+  background: linear-gradient(135deg, rgba(40, 167, 69, 0.1) 0%, rgba(72, 180, 97, 0.1) 100%);
+  border-color: rgba(40, 167, 69, 0.3);
+}
+
+.flowers-action:hover {
+  background: linear-gradient(135deg, rgba(40, 167, 69, 0.15) 0%, rgba(72, 180, 97, 0.15) 100%);
+  border-color: #28a745;
+}
+
+.shop-action {
+  background: linear-gradient(135deg, rgba(0, 123, 255, 0.1) 0%, rgba(108, 117, 125, 0.1) 100%);
+  border-color: rgba(0, 123, 255, 0.3);
+}
+
+.shop-action:hover {
+  background: linear-gradient(135deg, rgba(0, 123, 255, 0.15) 0%, rgba(108, 117, 125, 0.15) 100%);
+  border-color: #007bff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .parcel-actions {
+    padding: 1.5rem;
+    margin: 1rem;
+  }
+
+  .actions-header h3 {
+    font-size: 1.3rem;
+  }
+
+  .action-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+    padding: 1.5rem 1rem;
+  }
+
+  .action-icon {
+    font-size: 2.5rem;
+    width: 70px;
+    height: 70px;
+  }
+
+  .action-content h4 {
+    font-size: 1.2rem;
+  }
+
+  .action-content p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .parcel-actions {
+    padding: 1rem;
+    margin: 0.5rem;
+  }
+
+  .actions-header {
+    margin-bottom: 1.5rem;
+  }
+
+  .actions-header h3 {
+    font-size: 1.2rem;
+  }
+
+  .actions-grid {
+    gap: 1rem;
+  }
+
+  .action-card {
+    padding: 1rem;
+  }
+
+  .action-icon {
+    font-size: 2rem;
+    width: 60px;
+    height: 60px;
+  }
+
+  .action-content h4 {
+    font-size: 1.1rem;
+  }
+
+  .action-content p {
+    font-size: 0.85rem;
+  }
+}

@@ -1,0 +1,84 @@
+/* Animated Heart Styles */
+.animated-heart {
+  display: inline-block;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.animated-heart:hover {
+  transform: scale(1.1);
+}
+
+.heart-path {
+  animation: heartbeat 2s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.heart-particles {
+  animation: float 3s ease-in-out infinite;
+}
+
+.particle {
+  animation: sparkle 2s ease-in-out infinite;
+}
+
+.particle-1 {
+  animation-delay: 0s;
+}
+
+.particle-2 {
+  animation-delay: 0.5s;
+}
+
+.particle-3 {
+  animation-delay: 1s;
+}
+
+.particle-4 {
+  animation-delay: 1.5s;
+}
+
+/* Keyframe Animations */
+@keyframes heartbeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+  25% {
+    transform: scale(1.05);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  75% {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0.2;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.2);
+  }
+}
+
+/* Hover effects */
+.animated-heart:hover .heart-path {
+  animation-duration: 0.5s;
+}
+
+.animated-heart:hover .particle {
+  animation-duration: 1s;
+}

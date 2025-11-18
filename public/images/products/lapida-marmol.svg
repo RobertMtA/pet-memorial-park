@@ -1,0 +1,56 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="marbleGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8f9fa;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#e9ecef;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#dee2e6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ced4da;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="3" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f1f3f4"/>
+  
+  <!-- Ground -->
+  <ellipse cx="200" cy="280" rx="150" ry="15" fill="#adb5bd" opacity="0.5"/>
+  
+  <!-- Tombstone base -->
+  <rect x="120" y="200" width="160" height="80" fill="url(#marbleGradient)" filter="url(#shadow)" rx="5"/>
+  
+  <!-- Main tombstone -->
+  <path d="M 140 80 L 260 80 Q 280 80 280 100 L 280 200 L 140 200 L 140 100 Q 140 80 160 80 Z" 
+        fill="url(#marbleGradient)" filter="url(#shadow)"/>
+  
+  <!-- Marble veining -->
+  <path d="M 150 90 Q 180 110 220 95 Q 250 85 270 105" 
+        stroke="#adb5bd" stroke-width="1" fill="none" opacity="0.6"/>
+  <path d="M 160 130 Q 190 140 230 125 Q 260 115 275 135" 
+        stroke="#adb5bd" stroke-width="0.8" fill="none" opacity="0.4"/>
+  <path d="M 145 160 Q 175 170 215 155 Q 245 145 265 165" 
+        stroke="#adb5bd" stroke-width="0.6" fill="none" opacity="0.3"/>
+  
+  <!-- Engraved text area -->
+  <rect x="160" y="110" width="80" height="60" fill="none" stroke="#6c757d" stroke-width="1" opacity="0.5" rx="3"/>
+  
+  <!-- Decorative cross -->
+  <g transform="translate(200, 140)">
+    <rect x="-1" y="-15" width="2" height="30" fill="#6c757d"/>
+    <rect x="-10" y="-1" width="20" height="2" fill="#6c757d"/>
+  </g>
+  
+  <!-- Text placeholder lines -->
+  <line x1="170" y1="185" x2="230" y2="185" stroke="#6c757d" stroke-width="0.5" opacity="0.7"/>
+  <line x1="175" y1="195" x2="225" y2="195" stroke="#6c757d" stroke-width="0.5" opacity="0.7"/>
+  
+  <!-- Premium badge -->
+  <g transform="translate(320, 40)">
+    <circle r="25" fill="#ffd700" opacity="0.9"/>
+    <text x="0" y="0" text-anchor="middle" dominant-baseline="central" 
+          font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#333">
+      PREMIUM
+    </text>
+  </g>
+</svg>

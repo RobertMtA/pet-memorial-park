@@ -1,0 +1,984 @@
+/* Cemetery Page Styles */
+.cemetery-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 2rem;
+}
+
+/* Header Section */
+.cemetery-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, rgba(108, 117, 125, 0.1) 0%, rgba(173, 181, 189, 0.1) 100%);
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(108, 117, 125, 0.2);
+}
+
+.cemetery-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(45deg, #6c757d, #adb5bd, #6c757d);
+}
+
+.cemetery-header h1 {
+  font-size: 3rem;
+  color: #495057;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.cemetery-header p {
+  font-size: 1.3rem;
+  color: #6c757d;
+  max-width: 700px;
+  margin: 0 auto 1rem auto;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+.cemetery-subtitle {
+  font-size: 1.1rem !important;
+  color: #868e96 !important;
+  font-style: normal !important;
+  font-weight: 500;
+}
+
+/* Statistics Section */
+.cemetery-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.stat-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.stat-number {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #495057;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  font-size: 1rem;
+  color: #6c757d;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Search and Filter Section */
+.cemetery-controls {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 3rem;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.search-section {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 250px;
+  padding: 1rem 1.5rem;
+  border: 2px solid #e9ecef;
+  border-radius: 50px;
+  font-size: 1rem;
+  background: #f8f9fa;
+  transition: all 0.3s ease;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #6c757d;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(108, 117, 125, 0.1);
+}
+
+.search-btn {
+  padding: 1rem 2rem;
+  background: linear-gradient(45deg, #6c757d, #495057);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.search-btn:hover {
+  background: linear-gradient(45deg, #5a6268, #3d4043);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(108, 117, 125, 0.3);
+}
+
+.filter-section {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.filter-select {
+  padding: 0.8rem 1.2rem;
+  border: 2px solid #e9ecef;
+  border-radius: 25px;
+  background: #f8f9fa;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 150px;
+}
+
+.filter-select:focus {
+  outline: none;
+  border-color: #6c757d;
+  background: white;
+}
+
+/* Memorial Grid */
+.memorials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 4rem;
+  margin-bottom: 3rem;
+}
+
+.memorial-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+
+.memorial-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(45deg, #6c757d, #adb5bd);
+}
+
+.memorial-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.memorial-image {
+  width: 100%;
+  height: 200px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6c757d;
+  font-size: 3rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.memorial-image::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 50%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.1), transparent);
+}
+
+.memorial-content {
+  padding: 2rem;
+}
+
+.memorial-name {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #495057;
+  margin-bottom: 0.8rem;
+  text-align: center;
+}
+
+.memorial-dates {
+  color: #6c757d;
+  font-size: 0.95rem;
+  text-align: center;
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+
+.memorial-description {
+  color: #6c757d;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.memorial-actions {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.memorial-btn {
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-primary {
+  background: linear-gradient(45deg, #6c757d, #495057);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(45deg, #5a6268, #3d4043);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(108, 117, 125, 0.3);
+}
+
+.btn-secondary {
+  background: rgba(108, 117, 125, 0.1);
+  color: #6c757d;
+  border: 1px solid rgba(108, 117, 125, 0.2);
+}
+
+.btn-secondary:hover {
+  background: rgba(108, 117, 125, 0.2);
+  color: #495057;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: #6c757d;
+}
+
+.empty-state h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #495057;
+}
+
+.empty-state p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.empty-state .btn-primary {
+  font-size: 1.1rem;
+  padding: 1rem 2rem;
+}
+
+/* Loading State */
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem;
+  color: #6c757d;
+  font-size: 1.1rem;
+}
+
+.loading::before {
+  content: '';
+  width: 30px;
+  height: 30px;
+  border: 3px solid #e9ecef;
+  border-top: 3px solid #6c757d;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-right: 1rem;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 3rem;
+}
+
+.pagination-btn {
+  padding: 0.8rem 1.2rem;
+  border: 1px solid #e9ecef;
+  background: white;
+  color: #6c757d;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.pagination-btn:hover {
+  background: #f8f9fa;
+  border-color: #6c757d;
+}
+
+.pagination-btn.active {
+  background: linear-gradient(45deg, #6c757d, #495057);
+  color: white;
+  border-color: #495057;
+}
+
+.pagination-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Cemetery Grid */
+.cemetery-grid {
+  display: grid;
+  gap: 3rem;
+  margin-bottom: 3rem;
+  padding: 3rem;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 20px;
+  border: 2px solid rgba(108, 117, 125, 0.1);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Cemetery Legend */
+.cemetery-legend {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  margin-bottom: 2rem;
+}
+
+/* Angel Memorials Section */
+.angel-memorials-section {
+  background: linear-gradient(135deg, 
+    rgba(135, 206, 235, 0.1) 0%, 
+    rgba(230, 230, 250, 0.2) 25%, 
+    rgba(255, 182, 193, 0.1) 50%, 
+    rgba(255, 215, 0, 0.1) 75%, 
+    rgba(135, 206, 235, 0.1) 100%);
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  margin-bottom: 3rem;
+  position: relative;
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.angel-memorials-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 20% 30%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+              radial-gradient(circle at 80% 70%, rgba(135, 206, 235, 0.1) 0%, transparent 50%),
+              radial-gradient(circle at 50% 50%, rgba(230, 230, 250, 0.1) 0%, transparent 70%);
+  animation: celestialGlow 8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes celestialGlow {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.05); }
+}
+
+.angel-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.angel-header h2 {
+  font-size: 2.5rem;
+  color: #4a5568;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  animation: titleGlow 3s ease-in-out infinite;
+}
+
+@keyframes titleGlow {
+  0%, 100% { text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); }
+  50% { text-shadow: 0 0 20px rgba(255, 215, 0, 0.5), 0 2px 4px rgba(0, 0, 0, 0.1); }
+}
+
+.angel-header p {
+  font-size: 1.2rem;
+  color: #6b7280;
+  font-style: italic;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Angel Memorials Grid - Mejoras de responsividad */
+.angel-memorials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+  position: relative;
+  z-index: 2;
+  justify-items: center;
+  padding: 1rem;
+  overflow: visible;
+}
+
+@media (max-width: 768px) {
+  .angel-memorials-grid {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    padding: 0.8rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .angel-memorials-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.2rem;
+    padding: 0.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .angel-memorials-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    max-width: 100%;
+    padding: 0.5rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .angel-memorials-grid {
+    gap: 0.8rem;
+    padding: 0.3rem;
+  }
+}
+
+.angel-message {
+  text-align: center;
+  margin-top: 2rem;
+  position: relative;
+  z-index: 2;
+}
+
+.angel-message p {
+  font-size: 1.3rem;
+  color: #4a5568;
+  font-weight: 600;
+  font-style: italic;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  animation: messageFloat 4s ease-in-out infinite;
+}
+
+@keyframes messageFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+}
+
+.cemetery-legend h3 {
+  font-size: 1.5rem;
+  color: #495057;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-weight: 600;
+}
+
+.legend-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.legend-item:hover {
+  background: #e9ecef;
+  transform: translateY(-2px);
+}
+
+.legend-icon {
+  font-size: 1.5rem;
+  width: 2rem;
+  text-align: center;
+}
+
+.legend-item span:last-child {
+  font-weight: 500;
+  color: #495057;
+}
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .cemetery-page {
+    padding: 1.5rem;
+  }
+
+  .memorials-grid {
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1.8rem;
+  }
+
+  .cemetery-stats {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.3rem;
+  }
+}
+
+@media (max-width: 992px) {
+  .cemetery-header h1 {
+    font-size: 2.5rem;
+  }
+
+  .cemetery-header p {
+    font-size: 1.2rem;
+  }
+
+  .memorials-grid {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  }
+
+  .cemetery-stats {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .cemetery-page {
+    padding: 1rem;
+  }
+
+  .cemetery-header {
+    margin-bottom: 2rem;
+    padding: 2rem 1rem;
+  }
+
+  .cemetery-header h1 {
+    font-size: 2.2rem;
+  }
+
+  .cemetery-header p {
+    font-size: 1.1rem;
+  }
+
+  .cemetery-subtitle {
+    font-size: 1rem !important;
+  }
+
+  .cemetery-stats {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1rem;
+  }
+
+  .stat-card {
+    padding: 1.5rem;
+  }
+
+  .stat-number {
+    font-size: 2rem;
+  }
+
+  .stat-label {
+    font-size: 1rem;
+  }
+
+  .memorials-grid {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+  }
+
+  .memorial-card {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  .cemetery-grid {
+    gap: 2rem;
+    padding: 2rem;
+  }
+
+  .cemetery-legend {
+    padding: 1.5rem;
+  }
+
+  .legend-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Angel Memorials Mobile */
+  .angel-memorials-section {
+    padding: 2rem 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .angel-header h2 {
+    font-size: 2rem;
+  }
+
+  .angel-header p {
+    font-size: 1rem;
+  }
+
+  .angel-memorials-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .angel-message p {
+    font-size: 1.1rem;
+  }
+
+  .legend-items {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .cemetery-page {
+    padding: 0.8rem;
+  }
+
+  .cemetery-header {
+    padding: 1.8rem 0.8rem;
+  }
+
+  .cemetery-header h1 {
+    font-size: 2rem;
+  }
+
+  .cemetery-header p {
+    font-size: 1rem;
+  }
+
+  .cemetery-subtitle {
+    font-size: 0.95rem !important;
+  }
+
+  .cemetery-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.8rem;
+  }
+
+  .stat-card {
+    padding: 1.2rem;
+  }
+
+  .stat-number {
+    font-size: 1.8rem;
+  }
+
+  .stat-label {
+    font-size: 0.95rem;
+  }
+
+  .memorial-card {
+    max-width: none;
+  }
+
+  .memorial-name {
+    font-size: 1.2rem;
+  }
+
+  .memorial-description {
+    font-size: 0.9rem;
+  }
+
+  .memorial-btn {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.85rem;
+  }
+
+  .cemetery-grid {
+    gap: 1.8rem;
+    padding: 1.5rem;
+  }
+
+  /* Angel Memorials Mobile */
+  .angel-memorials-section {
+    padding: 2.5rem 0.8rem;
+  }
+
+  .angel-header h2 {
+    font-size: 1.8rem;
+  }
+
+  .angel-header p {
+    font-size: 0.95rem;
+  }
+
+  .angel-memorials-grid {
+    gap: 1.2rem;
+  }
+
+  .angel-message p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .cemetery-page {
+    padding: 0.5rem;
+  }
+
+  .cemetery-header {
+    padding: 1.5rem 0.5rem;
+  }
+
+  .cemetery-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .cemetery-header p {
+    font-size: 1rem;
+  }
+
+  .cemetery-subtitle {
+    font-size: 0.9rem !important;
+  }
+
+  .cemetery-stats {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+
+  .stat-card {
+    padding: 1rem;
+  }
+
+  .stat-number {
+    font-size: 1.8rem;
+  }
+
+  .stat-label {
+    font-size: 0.9rem;
+  }
+
+  .memorial-name {
+    font-size: 1.1rem;
+  }
+
+  .memorial-dates {
+    font-size: 0.85rem;
+  }
+
+  .memorial-description {
+    font-size: 0.85rem;
+  }
+
+  .memorial-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+  }
+
+  .memorials-grid {
+    gap: 3rem;
+  }
+
+  .cemetery-grid {
+    gap: 1.5rem;
+    padding: 1rem;
+  }
+
+  .cemetery-legend {
+    padding: 1rem;
+  }
+
+  .cemetery-legend h3 {
+    font-size: 1.2rem;
+  }
+
+  .legend-item {
+    padding: 0.75rem;
+  }
+
+  .legend-icon {
+    font-size: 1.2rem;
+  }
+
+  /* Angel Memorials Small Mobile */
+  .angel-memorials-section {
+    padding: 1.5rem 0.5rem;
+  }
+
+  .angel-header h2 {
+    font-size: 1.6rem;
+  }
+
+  .angel-header p {
+    font-size: 0.9rem;
+  }
+
+  .angel-memorials-grid {
+    gap: 1rem;
+  }
+
+  .angel-message p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .cemetery-page {
+    padding: 0.3rem;
+  }
+
+  .cemetery-header {
+    padding: 1.2rem 0.3rem;
+  }
+
+  .cemetery-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .cemetery-header p {
+    font-size: 0.9rem;
+  }
+
+  .cemetery-subtitle {
+    font-size: 0.85rem !important;
+  }
+
+  .stat-card {
+    padding: 0.8rem;
+  }
+
+  .stat-number {
+    font-size: 1.6rem;
+  }
+
+  .stat-label {
+    font-size: 0.85rem;
+  }
+
+  .memorial-name {
+    font-size: 1rem;
+  }
+
+  .memorial-dates {
+    font-size: 0.8rem;
+  }
+
+  .memorial-description {
+    font-size: 0.8rem;
+  }
+
+  .memorial-btn {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.75rem;
+  }
+
+  .cemetery-grid {
+    gap: 1.2rem;
+    padding: 0.8rem;
+  }
+
+  .cemetery-legend {
+    padding: 0.8rem;
+  }
+
+  .cemetery-legend h3 {
+    font-size: 1.1rem;
+  }
+
+  .legend-item {
+    padding: 0.6rem;
+  }
+
+  .legend-icon {
+    font-size: 1.1rem;
+  }
+
+  /* Angel Memorials Extra Small */
+  .angel-memorials-section {
+    padding: 1.2rem 0.3rem;
+  }
+
+  .angel-header h2 {
+    font-size: 1.4rem;
+  }
+
+  .angel-header p {
+    font-size: 0.85rem;
+  }
+
+  .angel-memorials-grid {
+    gap: 0.8rem;
+  }
+
+  .angel-message p {
+    font-size: 0.9rem;
+  }
+}
+
+/* Accesibilidad para animaciones angelicales */
+@media (prefers-reduced-motion: reduce) {
+  .angel-memorials-section::before,
+  .angel-header h2,
+  .angel-message p {
+    animation: none;
+  }
+}

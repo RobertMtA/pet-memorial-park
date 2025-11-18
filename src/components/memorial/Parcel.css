@@ -1,0 +1,132 @@
+/* Parcel Styles */
+.parcel {
+  aspect-ratio: 1;
+  background: linear-gradient(135deg, #e8f5e8 0%, #d4edda 100%);
+  border: 2px solid #c3e6cb;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  min-height: 200px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.parcel::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, rgba(255, 255, 255, 0.1), transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.parcel:hover::before {
+  opacity: 1;
+}
+
+.parcel:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  border-color: #28a745;
+}
+
+/* Empty Parcel */
+.empty-parcel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #6c757d;
+  text-align: center;
+  padding: 1rem;
+  width: 100%;
+  height: 100%;
+}
+
+.empty-parcel span {
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-top: 0.5rem;
+  opacity: 0.8;
+}
+
+.parcel-hint {
+  font-size: 0.75rem;
+  color: #28a745;
+  margin-top: 0.25rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  font-style: italic;
+}
+
+.parcel:hover .parcel-hint {
+  opacity: 0.8;
+}
+
+.parcel.show-actions {
+  border-color: #007bff;
+  background: linear-gradient(135deg, rgba(0, 123, 255, 0.1) 0%, rgba(108, 117, 125, 0.1) 100%);
+}
+
+.empty-parcel::before {
+  content: '🌱';
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  opacity: 0.6;
+}
+
+.parcel:hover .empty-parcel {
+  color: #28a745;
+}
+
+.parcel:hover .empty-parcel::before {
+  opacity: 1;
+}
+
+/* Occupied Parcel */
+.parcel.occupied {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-color: #6c757d;
+}
+
+.parcel.occupied:hover {
+  border-color: #495057;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .parcel {
+    min-height: 160px;
+    border-radius: 10px;
+  }
+
+  .empty-parcel span {
+    font-size: 0.8rem;
+  }
+
+  .empty-parcel::before {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .parcel {
+    min-height: 140px;
+    border-radius: 8px;
+  }
+
+  .empty-parcel span {
+    font-size: 0.7rem;
+  }
+
+  .empty-parcel::before {
+    font-size: 1.2rem;
+  }
+}

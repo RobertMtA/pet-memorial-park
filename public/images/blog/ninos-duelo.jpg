@@ -1,0 +1,105 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="familyBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E1F5FE;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#B3E5FC;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="bookGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8BC34A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4CAF50;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#familyBg)"/>
+  
+  <!-- Ground -->
+  <ellipse cx="200" cy="280" rx="180" ry="25" fill="#81C784" opacity="0.6"/>
+  
+  <!-- Adult figure (parent) -->
+  <g transform="translate(120, 180)">
+    <circle cx="0" cy="0" r="15" fill="#D7CCC8"/>
+    <rect x="-12" y="10" width="24" height="40" rx="5" fill="#2196F3"/>
+    <rect x="-8" y="45" width="16" height="25" rx="3" fill="#1976D2"/>
+  </g>
+  
+  <!-- Child figure -->
+  <g transform="translate(180, 200)">
+    <circle cx="0" cy="0" r="12" fill="#D7CCC8"/>
+    <rect x="-10" y="8" width="20" height="30" rx="4" fill="#FF9800"/>
+    <rect x="-6" y="35" width="12" height="20" rx="2" fill="#F57C00"/>
+  </g>
+  
+  <!-- Book they're reading together -->
+  <rect x="140" y="210" width="30" height="20" rx="2" fill="url(#bookGrad)"/>
+  <rect x="142" y="212" width="26" height="16" rx="1" fill="#E8F5E8"/>
+  <line x1="155" y1="212" x2="155" y2="228" stroke="#4CAF50" stroke-width="1"/>
+  
+  <!-- Pet memorial drawing/photo -->
+  <rect x="200" y="160" width="40" height="30" rx="3" fill="white"/>
+  <rect x="203" y="163" width="34" height="24" rx="2" fill="#FFF3E0"/>
+  <circle cx="220" cy="175" r="8" fill="#8D6E63"/>
+  <circle cx="217" cy="172" r="3" fill="#8D6E63"/>
+  <ellipse cx="223" cy="172" rx="2" ry="3" fill="#8D6E63"/>
+  <path d="M215 180 Q220 185 225 180" stroke="#8D6E63" stroke-width="2" fill="none"/>
+  
+  <!-- Heart above the drawing -->
+  <path d="M220 145 C215 140, 205 140, 205 150 C205 155, 220 170, 220 170 C220 170, 235 155, 235 150 C235 140, 225 140, 220 145 Z" fill="#FF6B6B" opacity="0.7"/>
+  
+  <!-- Toys/comfort items -->
+  <circle cx="80" cy="240" r="8" fill="#FF9800"/>
+  <rect x="75" y="235" width="10" height="10" rx="2" fill="#FFC107"/>
+  
+  <rect x="280" y="230" width="15" height="20" rx="3" fill="#E91E63"/>
+  <circle cx="287" cy="225" r="4" fill="#F8BBD9"/>
+  
+  <!-- Crayons -->
+  <rect x="250" y="200" width="3" height="20" rx="1" fill="#F44336"/>
+  <rect x="255" y="205" width="3" height="20" rx="1" fill="#2196F3"/>
+  <rect x="260" y="200" width="3" height="20" rx="1" fill="#4CAF50"/>
+  
+  <!-- Flowers (child's drawing style) -->
+  <g transform="translate(300, 180)">
+    <circle cx="0" cy="0" r="6" fill="#FFEB3B"/>
+    <circle cx="-8" cy="-3" r="4" fill="#FF9800"/>
+    <circle cx="8" cy="-3" r="4" fill="#FF5722"/>
+    <circle cx="-3" cy="-8" r="4" fill="#E91E63"/>
+    <circle cx="3" cy="-8" r="4" fill="#9C27B0"/>
+    <line x1="0" y1="6" x2="0" y2="20" stroke="#4CAF50" stroke-width="3"/>
+  </g>
+  
+  <!-- Sun (child's drawing) -->
+  <circle cx="80" cy="60" r="20" fill="#FFEB3B"/>
+  <line x1="60" y1="60" x2="45" y2="60" stroke="#FFEB3B" stroke-width="3"/>
+  <line x1="100" y1="60" x2="115" y2="60" stroke="#FFEB3B" stroke-width="3"/>
+  <line x1="80" y1="40" x2="80" y2="25" stroke="#FFEB3B" stroke-width="3"/>
+  <line x1="80" y1="80" x2="80" y2="95" stroke="#FFEB3B" stroke-width="3"/>
+  <line x1="94" y1="46" x2="105" y2="35" stroke="#FFEB3B" stroke-width="3"/>
+  <line x1="66" y1="74" x2="55" y2="85" stroke="#FFEB3B" stroke-width="3"/>
+  
+  <!-- Clouds -->
+  <ellipse cx="320" cy="50" rx="25" ry="15" fill="white" opacity="0.8"/>
+  <ellipse cx="340" cy="45" rx="20" ry="12" fill="white" opacity="0.8"/>
+  
+  <!-- Paw prints (memories) -->
+  <g transform="translate(50, 150)" opacity="0.4">
+    <ellipse cx="0" cy="0" rx="6" ry="4" fill="#81C784"/>
+    <circle cx="-3" cy="-5" r="2" fill="#81C784"/>
+    <circle cx="3" cy="-5" r="2" fill="#81C784"/>
+    <circle cx="-2" cy="-8" r="1.5" fill="#81C784"/>
+    <circle cx="2" cy="-8" r="1.5" fill="#81C784"/>
+  </g>
+  
+  <g transform="translate(350, 120)" opacity="0.3">
+    <ellipse cx="0" cy="0" rx="6" ry="4" fill="#81C784"/>
+    <circle cx="-3" cy="-5" r="2" fill="#81C784"/>
+    <circle cx="3" cy="-5" r="2" fill="#81C784"/>
+    <circle cx="-2" cy="-8" r="1.5" fill="#81C784"/>
+    <circle cx="2" cy="-8" r="1.5" fill="#81C784"/>
+  </g>
+  
+  <!-- Gentle light rays -->
+  <line x1="200" y1="30" x2="200" y2="50" stroke="#FFD700" stroke-width="2" opacity="0.3"/>
+  <line x1="180" y1="35" x2="185" y2="55" stroke="#FFD700" stroke-width="1" opacity="0.2"/>
+  <line x1="220" y1="35" x2="215" y2="55" stroke="#FFD700" stroke-width="1" opacity="0.2"/>
+</svg>

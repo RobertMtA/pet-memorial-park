@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    
+    <!-- Favicon y iconos -->
+    <link rel="icon" type="image/png" href="/logo-pet-memorial-park.png" />
+    <link rel="apple-touch-icon" href="/logo-pet-memorial-park.png" />
+    
+    <!-- Meta tags básicos -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    
+    <!-- Google Search Console Verification -->
+    <meta name="google-site-verification" content="xw57IAl-wUE8CiYJb9eo3bECfcBCG4n5lAY0q_whYiY" />
+    <title>Pet Memorial Park - Cementerio Virtual para Mascotas | Honra la Memoria de tu Compañero</title>
+    <meta name="description" content="Pet Memorial Park es un cementerio virtual donde puedes crear memoriales eternos para tus mascotas. Comparte fotos, recuerdos y mantén viva la memoria de tu compañero fiel para siempre." />
+    <meta name="keywords" content="cementerio mascotas, memorial virtual, recuerdos mascotas, homenaje mascotas, cementerio virtual, pet memorial, mascotas fallecidas" />
+    <meta name="author" content="Pet Memorial Park" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://petmemorialpark.com/" />
+    <meta property="og:title" content="Pet Memorial Park - Cementerio Virtual para Mascotas" />
+    <meta property="og:description" content="Crea memoriales eternos para tus mascotas. Comparte fotos, recuerdos y mantén viva la memoria de tu compañero fiel." />
+    <meta property="og:image" content="/logo-pet-memorial-park.png" />
+    <meta property="og:site_name" content="Pet Memorial Park" />
+    <meta property="og:locale" content="es_ES" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://petmemorialpark.com/" />
+    <meta property="twitter:title" content="Pet Memorial Park - Cementerio Virtual para Mascotas" />
+    <meta property="twitter:description" content="Crea memoriales eternos para tus mascotas. Comparte fotos, recuerdos y mantén viva la memoria de tu compañero fiel." />
+    <meta property="twitter:image" content="/logo-pet-memorial-park.png" />
+    
+    <!-- Datos estructurados JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Pet Memorial Park",
+      "description": "Cementerio virtual para mascotas donde puedes crear memoriales eternos",
+      "url": "https://petmemorialpark.com",
+      "logo": "/logo-pet-memorial-park.png",
+      "sameAs": [],
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://petmemorialpark.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+    
+    <!-- Preconnect para mejorar rendimiento -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Meta tags adicionales para SEO -->
+    <meta name="theme-color" content="#667eea" />
+    <meta name="msapplication-TileColor" content="#667eea" />
+    <meta name="msapplication-TileImage" content="/logo-pet-memorial-park.png" />
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://petmemorialpark.com/" />
+
+    <!-- n8n Chat Styles -->
+    <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+
+    <!-- n8n Chat Widget -->
+    <script type="module">
+      import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js'
+
+      createChat({
+        // TODO: reemplaza esta URL por tu webhook en producción
+        webhookUrl: 'https://rodrigoalberti4.app.n8n.cloud/webhook/28cc3fe8-acd5-490f-893b-25c740c1705a/chat'
+      })
+    </script>
+  </body>
+</html>

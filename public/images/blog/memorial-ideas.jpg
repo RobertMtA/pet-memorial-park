@@ -1,0 +1,70 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="backgroundGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F0F8FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E6E6FA;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="candleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFE4B5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#DEB887;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#backgroundGrad)"/>
+  
+  <!-- Table surface -->
+  <rect x="0" y="200" width="400" height="100" fill="#8B4513" opacity="0.3"/>
+  
+  <!-- Photo frame -->
+  <rect x="80" y="120" width="100" height="80" rx="5" fill="#8B4513"/>
+  <rect x="90" y="130" width="80" height="60" rx="3" fill="#F5F5DC"/>
+  
+  <!-- Pet silhouette in frame -->
+  <ellipse cx="130" cy="155" rx="25" ry="20" fill="#4A4A4A"/>
+  <circle cx="125" cy="150" r="8" fill="#4A4A4A"/>
+  <ellipse cx="120" cy="148" rx="2" ry="3" fill="#4A4A4A"/>
+  <ellipse cx="135" cy="148" rx="2" ry="3" fill="#4A4A4A"/>
+  
+  <!-- Candles -->
+  <rect x="220" y="140" width="8" height="40" fill="url(#candleGrad)"/>
+  <rect x="240" y="135" width="8" height="45" fill="url(#candleGrad)"/>
+  <rect x="260" y="145" width="8" height="35" fill="url(#candleGrad)"/>
+  
+  <!-- Flames -->
+  <ellipse cx="224" cy="135" rx="3" ry="8" fill="#FF4500"/>
+  <ellipse cx="244" cy="130" rx="3" ry="8" fill="#FF6347"/>
+  <ellipse cx="264" cy="140" rx="3" ry="8" fill="#FF4500"/>
+  
+  <!-- Flowers -->
+  <g transform="translate(300, 160)">
+    <circle cx="0" cy="0" r="12" fill="#FF69B4"/>
+    <circle cx="-8" cy="-8" r="8" fill="#FFB6C1"/>
+    <circle cx="8" cy="-8" r="8" fill="#FF1493"/>
+    <circle cx="0" cy="-15" r="6" fill="#FFC0CB"/>
+    <rect x="-2" y="5" width="4" height="20" fill="#228B22"/>
+  </g>
+  
+  <!-- Memory box -->
+  <rect x="50" y="220" width="60" height="40" rx="3" fill="#CD853F"/>
+  <rect x="55" y="225" width="50" height="30" rx="2" fill="#DEB887"/>
+  <circle cx="80" cy="240" r="3" fill="#8B4513"/>
+  
+  <!-- Paw print charm -->
+  <g transform="translate(320, 220)">
+    <ellipse cx="0" cy="0" rx="6" ry="4" fill="#FFD700"/>
+    <circle cx="-3" cy="-5" r="2" fill="#FFD700"/>
+    <circle cx="3" cy="-5" r="2" fill="#FFD700"/>
+    <circle cx="-2" cy="-8" r="1.5" fill="#FFD700"/>
+    <circle cx="2" cy="-8" r="1.5" fill="#FFD700"/>
+  </g>
+  
+  <!-- Decorative elements -->
+  <circle cx="150" cy="80" r="3" fill="#FFD700" opacity="0.7"/>
+  <circle cx="250" cy="90" r="2" fill="#FF69B4" opacity="0.6"/>
+  <circle cx="350" cy="70" r="4" fill="#87CEEB" opacity="0.5"/>
+  
+  <!-- Soft light rays -->
+  <line x1="130" y1="50" x2="130" y2="100" stroke="#FFD700" stroke-width="1" opacity="0.3"/>
+  <line x1="244" y1="60" x2="244" y2="120" stroke="#FFD700" stroke-width="1" opacity="0.4"/>
+</svg>

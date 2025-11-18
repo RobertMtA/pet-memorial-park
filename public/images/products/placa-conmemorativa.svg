@@ -1,0 +1,144 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bronzeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d4af37;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#cd853f;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#b8860b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b7355;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="plateGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5f5dc;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#daa520;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#b8860b;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="engravingGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#8b7355;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#654321;stop-opacity:1" />
+    </radialGradient>
+    <filter id="plateShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="5" dy="5" stdDeviation="8" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+    <filter id="engraving" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="1" dy="1" stdDeviation="1" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f0f8ff"/>
+  
+  <!-- Wall mount background -->
+  <rect x="50" y="50" width="300" height="200" fill="#e6e6fa" rx="10" opacity="0.3"/>
+  
+  <!-- Main plaque -->
+  <g transform="translate(200, 150)" filter="url(#plateShadow)">
+    <rect x="-120" y="-80" width="240" height="160" fill="url(#plateGradient)" rx="15"/>
+    
+    <!-- Plaque border -->
+    <rect x="-115" y="-75" width="230" height="150" fill="none" stroke="url(#bronzeGradient)" stroke-width="3" rx="12"/>
+    <rect x="-110" y="-70" width="220" height="140" fill="none" stroke="url(#bronzeGradient)" stroke-width="1" rx="10" opacity="0.6"/>
+    
+    <!-- Decorative corners -->
+    <g opacity="0.8">
+      <circle cx="-100" cy="-60" r="8" fill="url(#bronzeGradient)"/>
+      <circle cx="100" cy="-60" r="8" fill="url(#bronzeGradient)"/>
+      <circle cx="-100" cy="60" r="8" fill="url(#bronzeGradient)"/>
+      <circle cx="100" cy="60" r="8" fill="url(#bronzeGradient)"/>
+      
+      <!-- Corner decorations -->
+      <path d="M -100 -68 L -100 -52 M -108 -60 L -92 -60" stroke="#8b7355" stroke-width="2"/>
+      <path d="M 100 -68 L 100 -52 M 92 -60 L 108 -60" stroke="#8b7355" stroke-width="2"/>
+      <path d="M -100 52 L -100 68 M -108 60 L -92 60" stroke="#8b7355" stroke-width="2"/>
+      <path d="M 100 52 L 100 68 M 92 60 L 108 60" stroke="#8b7355" stroke-width="2"/>
+    </g>
+  </g>
+  
+  <!-- Engraved content area -->
+  <g transform="translate(200, 150)" filter="url(#engraving)">
+    <!-- Title area -->
+    <rect x="-90" y="-50" width="180" height="20" fill="url(#engravingGradient)" rx="3" opacity="0.3"/>
+    
+    <!-- Main text lines (representing engraved text) -->
+    <g opacity="0.7">
+      <rect x="-80" y="-45" width="160" height="3" fill="#654321" rx="1"/>
+      <rect x="-70" y="-38" width="140" height="2.5" fill="#654321" rx="1"/>
+      <rect x="-75" y="-31" width="150" height="2.5" fill="#654321" rx="1"/>
+    </g>
+    
+    <!-- Memorial symbol (paw print) -->
+    <g transform="translate(0, -10) scale(1.5)" opacity="0.6">
+      <ellipse cx="0" cy="0" rx="8" ry="6" fill="#654321"/>
+      <circle cx="-6" cy="-8" r="3" fill="#654321"/>
+      <circle cx="6" cy="-8" r="3" fill="#654321"/>
+      <circle cx="-10" cy="-4" r="2.5" fill="#654321"/>
+      <circle cx="10" cy="-4" r="2.5" fill="#654321"/>
+    </g>
+    
+    <!-- Date lines -->
+    <g opacity="0.6">
+      <rect x="-60" y="15" width="50" height="2" fill="#654321" rx="1"/>
+      <rect x="-5" y="15" width="8" height="2" fill="#654321" rx="1"/>
+      <rect x="10" y="15" width="50" height="2" fill="#654321" rx="1"/>
+    </g>
+    
+    <!-- Message lines -->
+    <g opacity="0.5">
+      <rect x="-85" y="25" width="170" height="2" fill="#654321" rx="1"/>
+      <rect x="-75" y="32" width="150" height="2" fill="#654321" rx="1"/>
+      <rect x="-80" y="39" width="160" height="2" fill="#654321" rx="1"/>
+      <rect x="-65" y="46" width="130" height="2" fill="#654321" rx="1"/>
+    </g>
+    
+    <!-- Heart symbol -->
+    <g transform="translate(0, 55) scale(0.8)" opacity="0.4">
+      <path d="M -8 -4 Q -12 -12 -6 -16 Q 0 -12 0 -8 Q 0 -12 6 -16 Q 12 -12 8 -4 Q 4 4 0 16 Q -4 4 -8 -4 Z" 
+            fill="#654321"/>
+    </g>
+  </g>
+  
+  <!-- Mounting holes -->
+  <g opacity="0.4">
+    <circle cx="120" cy="80" r="3" fill="#8b7355"/>
+    <circle cx="280" cy="80" r="3" fill="#8b7355"/>
+    <circle cx="120" cy="220" r="3" fill="#8b7355"/>
+    <circle cx="280" cy="220" r="3" fill="#8b7355"/>
+  </g>
+  
+  <!-- Memorial badge -->
+  <g transform="translate(320, 50)">
+    <circle r="28" fill="#8b4513" opacity="0.9"/>
+    <text x="0" y="-3" text-anchor="middle" dominant-baseline="central" 
+          font-family="Arial, sans-serif" font-size="6" font-weight="bold" fill="#fff">
+      MEMORIAL
+    </text>
+    <text x="0" y="8" text-anchor="middle" dominant-baseline="central" 
+          font-family="Arial, sans-serif" font-size="10" fill="#fff">
+      📋
+    </text>
+  </g>
+  
+  <!-- Personalized badge -->
+  <g transform="translate(70, 80)">
+    <circle r="20" fill="#daa520" opacity="0.9"/>
+    <text x="0" y="-2" text-anchor="middle" dominant-baseline="central" 
+          font-family="Arial, sans-serif" font-size="5" font-weight="bold" fill="#fff">
+      GRABADO
+    </text>
+    <text x="0" y="6" text-anchor="middle" dominant-baseline="central" 
+          font-family="Arial, sans-serif" font-size="8" fill="#fff">
+      ✍️
+    </text>
+  </g>
+  
+  <!-- Shine effects -->
+  <g transform="translate(200, 150)" opacity="0.4">
+    <ellipse cx="-60" cy="-40" rx="15" ry="3" fill="#fff" transform="rotate(-30)"/>
+    <ellipse cx="40" cy="-50" rx="12" ry="2" fill="#fff" transform="rotate(20)"/>
+    <ellipse cx="-70" cy="30" rx="10" ry="2" fill="#fff" transform="rotate(-45)"/>
+  </g>
+  
+  <!-- Decorative elements -->
+  <circle cx="100" cy="220" r="3" fill="#e6e6fa" opacity="0.5"/>
+  <circle cx="300" cy="230" r="2.5" fill="#e6e6fa" opacity="0.4"/>
+  <circle cx="80" cy="180" r="2" fill="#e6e6fa" opacity="0.6"/>
+  <circle cx="320" cy="170" r="2.8" fill="#e6e6fa" opacity="0.3"/>
+</svg>
